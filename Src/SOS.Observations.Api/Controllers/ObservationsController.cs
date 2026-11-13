@@ -669,8 +669,6 @@ public class ObservationsController : ControllerBase
     ///     should be passed to get the next page.
     /// </summary>
     /// <remarks>
-    /// This is an experimental endpoint for deep pagination using Elasticsearch search_after function.
-    /// If it requires too much resources, it may be disabled or rate limited in the future.
     /// 
     /// **Important**: To use search_after pagination effectively:
     /// 1. You MUST use the same sort field (sortBy parameter) in each request.
